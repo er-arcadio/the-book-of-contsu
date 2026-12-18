@@ -21,4 +21,5 @@ nav_order: 1
 - New here? Read [The Code](core/01-the-code) — one page — then [the six practices](practices/six-practices).
 - Prefer stories? Start with [The Anthology](stories/).
 - Wondering what this is *not*? See [Not God](philosophy/not-god).
+- Wondering if this is made up? See [Common Ground](common-ground/).
 - Want to start a Circle? See [the community layer](community/community-layer).

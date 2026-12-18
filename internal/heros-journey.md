@@ -1,7 +1,6 @@
 ---
 title: Hero's Journey / Ten Morals
-parent: Reference
-nav_order: 1
+nav_exclude: true
 ---
 
 # Hero's Journey / Ten Morals Reference Chart

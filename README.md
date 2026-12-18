@@ -16,7 +16,7 @@ A practical, modern guide for living â€” hope, purpose, groundedness, and ease â
 | `community/` | Circles, Keepers, the Gathering, Circle Traditions, the four rites |
 | `philosophy/` | Not God, the is-ought and pantheism questions, relationship ethics |
 | `children/` | Transmission by age; the children's edition |
-| `reference/` | Hero's Journey / Ten Morals chart |
+| `common-ground/` | Where the teachings echo religion, philosophy, and psychology |
 | `internal/` | Working material, **not published to the site**: marketing plan, outreach strategy, lineage note, action items, roadmap, and the full working document |
 
 ## Site

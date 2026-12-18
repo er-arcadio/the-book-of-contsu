@@ -1,0 +1,13 @@
+title: The Book of Contsu
+description: A practical, modern guide for living — hope, purpose, groundedness, and ease — and a way for communities to live and grow together.
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+search_enabled: true
+heading_anchors: true
+aux_links: {}
+exclude:
+  - internal/
+  - README.md
+  - .gitignore
+  - CLAUDE.md

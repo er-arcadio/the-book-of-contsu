@@ -6,6 +6,18 @@ Measured against `writing-style.md`. This is findings only: no page has been edi
 - **Cut** — the line explains what's already shown.
 - **Move** — the content is fine but belongs in `internal/` or a labeled care note.
 
+## Status
+
+**Applied (second pass):** 12 moves, 7 cuts, and the story 1 rewrites.
+- Moved out of reader pages into `design-notes.md`: the memory-aid and morals-vs-practices notes, the tattoo and vivid-acts rationales, the community-layer justification, the planning header on the rites, the scholarly intro on children, the placeholder, the Hero's Journey editing note, and the masks-table aside.
+- The safety line in Release is now a separate "Care note."
+- Cut: the "two mediums" sentence, the community closing paragraph, the italic notes under stories 1, 2 and 3, and the "relief" sentence in story 2.
+- Story 1: the Wolf line, the personification, the flourish, the epiphany, and the ending (now option B).
+
+**Left alone on purpose:** the home slogan and The Sailor's Anchor (both approved by you); the 2 story 9 cuts wait on your say-so.
+
+**Pending, for review page by page:** the remaining rewrites, including all of Not God, the Static, the Question, the Return, the Release teaching, the six-practices table, the stories 2 and 3 antitheses, and the rites and community wording.
+
 ## Overall
 
 The strongest text is the framing story (Sections I, III, IV, VI) and the rites. The weakest is anything written as design documentation that ended up on a reader page: the practices table, Not God, the community layer, and several notes and headers. The stories repeat one habit, an italic note that explains the story.

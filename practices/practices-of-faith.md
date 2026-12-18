@@ -20,12 +20,9 @@ nav_order: 2
   happened to them: the date they first tied their own Thread at
   Coming-of-age, the date The Knot was tied at Partnership, the date they
   first took up a practice seriously, or the anniversary of a death being
-  honored. Deliberately impermanent, unlike a tattoo — consistent with a
-  cosmology where nothing is fixed.
+  honored. Deliberately impermanent, unlike a tattoo.
 
-**Vivid acts, with cadence** — fire belongs only to Gratitude's annual
-burning; water belongs only to Release, looping back to Contsu "at the water's
-edge" in Section I.
+**Vivid acts, with cadence**
 
 | Practice | Act | Cadence |
 |---|---|---|

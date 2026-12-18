@@ -6,8 +6,7 @@ nav_order: 2
 
 # The Four Rites of Passage
 
-**Phase 4 — Four rites of passage.** *Confirmed.* Likely the highest-leverage piece of
-the plan.
+Four rites mark a life: birth, coming of age, partnership, and death.
 
 - **Birth — The Naming** *(Unity).* The child is held up before those
   gathered.

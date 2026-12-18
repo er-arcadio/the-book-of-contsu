@@ -22,7 +22,7 @@ The cart went over at the bend. He had taken the bend fast. He was fast because 
 
 Each answer was a step further from the road and closer to himself. When he reached the bottom of the page, there was no bend left in it. There was only a hungry man in a hurry, carrying an argument.
 
-He did not feel punished. He felt something closer to relief, the relief of finding the loose thread at last, in a place where he could actually reach it. He began eating before he left. He began leaving earlier. And when he was angry, he began waiting, because he knew now where anger took him on that road.
+He began eating before he left. He began leaving earlier. And when he was angry, he began waiting, because he knew now where anger took him on that road.
 
 He told his younger brother all of it. He held out the paper like a gift.
 
@@ -37,7 +37,3 @@ He took the bend fast again the next season, because the road was bad and what c
 He told everyone about the road.
 
 Years later, he is an old man who still tells it. He tells the story the same way every time, at every dinner, to anyone who will sit still for it, and every year fewer people do. His children have their own version of the story now, one where he is the road.
-
----
-
-*This is the one story in the Anthology that does not close. The Code offered the younger brother the same page and the same lamp it offered the elder. Nothing in it was withheld. Nothing in it forces anyone to take it up.*

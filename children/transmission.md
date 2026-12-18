@@ -6,10 +6,7 @@ nav_order: 1
 
 # Transmission for Children
 
-Mapped to developmental stages (Piaget, Erikson) rather than inventing a
-separate track — Coming-of-age is already aligned to Ego Death, so
-cosmology (I–III, Static and its masks) is deliberately introduced there,
-at the age abstraction and identity actually become graspable, not before.
+How the practices and stories reach a child, by age.
 
 - **Ages 0–6 — Practice only, no stories.** The six practices as short,
   repeated parent-and-child routines, no mythology attached:

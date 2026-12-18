@@ -10,8 +10,7 @@ Three tiers, deliberately with no central authority above them —
 structurally closer to Alcoholics Anonymous (autonomous local groups, a
 role earned through visible practice, no ordained hierarchy) or a Quaker
 meeting (elders recognized by community consensus, never appointed) than
-to a traditional top-down church. A centralized layer above the Gathering
-would contradict Not God's "no single exclusive revelation."
+to a traditional top-down church.
 
 - **The Circle** — a small, consistent group (roughly 6–15 people) that
   meets weekly for Integrate. Self-forming, no officiant required, nothing
@@ -77,7 +76,3 @@ long-term only if a few things are made explicit rather than assumed:
    speaks for their own Circle's practice, not for the framework as a
    whole. There is no spokesperson, because there is no organization to
    speak for.
-
-These aren't rules imposed from outside — they're the Circle agreeing, in
-advance, to the conditions that keep it a Circle rather than letting it
-drift into becoming a small institution.

@@ -27,6 +27,4 @@ nav_order: 1
 - **Ripple** — what happens when a thread in the weave is tugged: cause and
   effect spreading outward through the fabric, further than any one person
   can track, eventually reaching back. Thread describes what's connected;
-  Ripple describes what happens when something moves. Not two competing
-  images — a tug felt through a weave and a ripple through water are the
-  same phenomenon in two mediums.
+  Ripple describes what happens when something moves.

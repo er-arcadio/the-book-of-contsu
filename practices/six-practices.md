@@ -16,15 +16,7 @@ nav_order: 1
 | **Gratitude** | Daily gratitude naming | Simplicity, Intention w/o Grasping | Redirects attention from the gap (what's missing) to what's already present, undercutting grasping at the root | Chronic dissatisfaction — the treadmill of "more" |
 
 **Memory aid — STRING:** **S**till, **T**race, **R**elease, **I**ntegrate,
-**N**urture, **G**ratitude. All six practices, in this order, spell the
-word running through the rest of the book's imagery — Thread, knots,
-bond.
-
-**Note:** Suffering as Teacher has no daily practice — deliberate, not a
-gap. It belongs to the narrative (the Hero's Trials), not the rhythm.
-Compassion appears twice (Hero stage and daily practice) — the one
-deliberate redundancy, since it's the moral every tradition converges on
-hardest.
+**N**urture, **G**ratitude.
 
 **Release, expanded.** Once a month, set aside a full day to release
 whatever has the tightest grip on your attention right now. A day of
@@ -44,9 +36,9 @@ something has become until it's gone — a habit, a relationship, a
 possession, a routine — and its absence reveals how much of your
 steadiness was actually borrowed rather than built. Where a person is
 involved, the point isn't to devalue the bond, only to confirm it's
-chosen — not just leaned on out of habit. (This is about testing
-over-reliance, not a substitute for real safety support if a relationship
-involves harm — that calls for real help, not a monthly practice.)
+chosen — not just leaned on out of habit.
+
+**Care note.** This practice tests over-reliance. It does not replace real safety support. If a relationship involves harm, that calls for real help, not a monthly practice.
 
 **How:** never do this alone. Have at least one partner or witness —
 someone you check in with, in person or otherwise, for a single,

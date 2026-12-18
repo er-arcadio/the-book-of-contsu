@@ -24,7 +24,7 @@ that story's vice:
 | Story | Mask | How it operates |
 |---|---|---|
 | 1. The Separate House | The Wolf at the Door | Convinces Mara that what's beyond the fence is a threat, not a neighbor — danger as an excuse for distance |
-| 2. The Same Road | The Interrogator | Demands "whose fault is this?" and is only satisfied by an answer that points away from the self — the one mask that wins |
+| 2. The Same Road | The Interrogator | Demands "whose fault is this?" and is only satisfied by an answer that points away from the self |
 | 3. The Loud Room | The Crowd | A hundred overlapping voices, each convinced it's the one worth hearing, drowning out the one that actually is |
 | 4. The Unclenched Hand | The Closed Fist | Tightens around the stone the moment the throw matters — certain that force is how you make anything go where you want |
 | 5. The Name Given Back | The Armor | Flatters and protects, right up until the moment speed and bare hands are what's actually needed |

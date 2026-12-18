@@ -21,7 +21,3 @@ not a required plot for any single character to complete.
 | Ordeal | Reciprocity | Faces the direct return of something they once gave or withheld |
 | Reward | Simplicity | Sets down what they'd been carrying — the reward is lightness, not acquisition |
 | Return | Inward return | Comes home and discovers what they sought was already in them |
-
-**Note:** soften the Return stage so it is explicitly not about individual
-glory or triumph — the Hero hands the discovery back to the community with
-no personal credit attached.

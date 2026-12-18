@@ -43,7 +43,3 @@ Idris ran down the hall, slowly now, so as not to spill the cup of water he had 
 "I wasn't worried," the old man said. "I knew you'd get here."
 
 Idris did not tell him how close he had come to missing it. He only sat down on the edge of the bed, and for a while neither of them said anything, and the feast roared on beyond the door, and for the first time that day it did not seem loud at all.
-
----
-
-*The room was never the problem. It could not be quieted, and the story does not ask it to be. What changed was that, for one minute, nothing was asked of Idris except that he be exactly where he was.*

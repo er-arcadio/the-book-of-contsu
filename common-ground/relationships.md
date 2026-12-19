@@ -6,53 +6,59 @@ nav_order: 4
 
 # Relationships
 
-Here the common ground is narrower than anywhere else in the book. The traditions agree on how people should treat each other. They differ on the shape a relationship should take. Contsu's [guidelines](../philosophy/relationship-ethics) name no single shape. They hold to the conduct most traditions share: honesty, kept promises, consent and care for children. They sit closer to modern ethics and psychology than to any one religious code.
+On how to treat a partner, the traditions agree. On what shape a relationship should take, they split into three views. Contsu names no shape. It describes what each one tends to produce, and leaves the choice to you.
 
-## 1. Full, willing consent
+## The shared floor
 
-- **Religion.** In principle, Islamic marriage law requires the free consent of both parties. Practice has often fallen short of principle.
-- **Philosophy.** Kant: never treat a person merely as a means (1785).
-- **Law and medicine.** Informed consent is the base of both.
+Religions, philosophers and psychologists all hold the same base:
 
-## 2. Honest disclosure
+- Full, willing consent.
+- Honesty with those you are close to.
+- Promises kept.
+- Care for any child, whatever the adults' arrangement.
+- No harm to body or mind.
 
-- **Religion.** The Ten Commandments forbid false witness and adultery, both breaches of trust.
-- **Psychology.** Gottman's studies of couples find that trust is built or lost in many small moments of honesty and attention (Gottman & Silver, 1999).
+The [relationship guidelines](../philosophy/relationship-ethics) begin here. If a path breaks one of these, it breaks the Code, and the cost comes back. See [Cause and Effect](../core/01-the-code).
 
-## 3. Keep your word
+## Three paths
 
-- **Religion.** "Let your yes be yes" (Matthew 5:37). "Fulfil your contracts" (Quran 5:1).
-- **Philosophy.** Kant treated a broken promise as a kind of lie about your own will.
-- **Psychology.** Rusbult's investment model: commitment grows with what two people have put in, and it predicts who stays together (Rusbult, 1980).
+### Covenant
 
-## 4. Care for any child, without condition
+Sex and family live inside lifelong marriage. Held by Orthodox Judaism, traditional Christianity and Islam, and Confucian family ethics. Among philosophers: Aquinas's natural law, and the Stoic Musonius Rufus, who allowed sex only within marriage.
 
-- **Religion.** Nearly every tradition makes the care of children a duty.
-- **Psychology.** Attachment theory: a child's security rests on a steady caregiver, whatever the adults' arrangement (Bowlby, 1969; Ainsworth, 1978).
+If you choose it:
 
-## 5. Equals, watchful of imbalance
+- **Expect:** clear rules, a community that shares them, and a partner who has made the same promise. Research finds that stable, committed partnerships tend to go with better health and happiness. Part of that gap comes from who chooses to marry, and the rest is what commitment itself adds.
+- **Expect:** a cost to anyone the standard excludes, including people whose orientation it does not recognize. Shame about desire makes sexual problems worse, as clinicians commonly find. Where leaving is shamed, harm can last longer.
 
-- **Philosophy.** Rawls's veil of ignorance (1971): fair rules are the ones you would choose without knowing which side you would stand on. Feminist ethics, from Wollstonecraft on, made unequal power central to the question of consent.
-- **Psychology.** Keltner (2016) summarizes research showing that holding power tends to reduce empathy.
-- **Religion.** Many traditions long assumed unequal standing between spouses. Many of their modern branches now teach partnership.
+### Consent and care
 
-## 6. Desire is a natural part of being alive
+Any relationship is sound if it is consensual, honest and caring, and one standard holds for everyone. Held by Reform and Reconstructionist Judaism, many Protestant churches, Quakers, Unitarian Universalists, and many Buddhist teachers. Among philosophers: Kant on never treating a person as a mere means, Mill on harm as the only limit, Rawls on rules fair to all, and feminist ethics on watching for unequal power.
 
-- **Religion.** The Song of Songs celebrates desire in the Hebrew Bible. Jewish law treats marital intimacy as a duty owed (*onah*). Paul says spouses owe each other (1 Corinthians 7:3–5). Tantric traditions in Hinduism and Buddhism work with desire.
-- **Psychology.** Clinicians who treat sexual difficulties commonly find that shame makes them worse.
+If you choose it:
 
-## 7. One standard for every relationship
+- **Expect:** a path that fits more lives, with consent and honesty at the center and a clear way out of harm.
+- **Expect:** fewer given rules, so more to agree between you, out loud. There is little built-in ritual or community, and without a real commitment, a relationship can drift.
 
-This is where the traditions part most. Orthodox Judaism, much of traditional Christianity and Islam, and some other schools teach standards that differ by orientation. Reform and Reconstructionist Judaism, many Protestant churches, the Quakers, Unitarian Universalists and many Buddhist teachers hold one standard. Contsu follows the second group. Its guideline gives the reason: a double standard by orientation rests on nothing but prejudice.
+### Discipline of desire
 
-- **Philosophy.** Equal standing is a core principle of modern liberal ethics and law.
-- **Psychology.** The American Psychiatric Association removed homosexuality from its list of mental disorders in 1973.
+Restraint is the higher path, and everyone else follows a rule against harm. Held by Buddhist and Hindu renunciates, and by Jain and Christian monastics. Among philosophers: Epicurus on pruning desire, and the Stoics on mastery of it.
 
-## 8. Health and safety
+If you choose it:
 
-- **Religion.** A hadith: "There is to be no harm and no reciprocating harm" (Nawawi 32).
-- **Medicine.** The Hippocratic tradition asks first that the healer do no harm.
+- **Expect:** free attention, a strong community of practice, and a fit with [Release](../practices/six-practices).
+- **Expect:** a hard standard to hold for life. Pushing a thought away tends to bring it back (Wegner, 1987). It works best with a community, or as a season rather than a permanent rule.
+
+## The popular path
+
+Most people today live on the second path, and it is the one psychology supports best. Even so, the evidence backs the qualities more than the form. Close, honest, secure relationships predict health and happiness (Holt-Lunstad et al., 2010; Waldinger & Schulz, 2023). Secure attachment and trust built through small acts of attention matter in any shape (Bowlby, 1969; Gottman & Silver, 1999). People who commit on purpose, and keep investing, stay together (Rusbult, 1980).
+
+So the path with the strongest support is the second one, plus a deliberate commitment. Marriage is one way to make a commitment. It is not the only one.
+
+## Where Contsu stands
+
+Contsu names no form. It holds the floor, tells you what each path tends to bring, and trusts you to choose. A member of a Covenant tradition keeps it. A member who follows the second path does the same. Nothing in the book asks otherwise.
 
 ## Where they differ
 
-The traditions differ on the structure of a relationship: marriage, monogamy, divorce, and sex before or outside marriage. Contsu names no structure. Agreement is strongest on conduct (consent, honesty, promises, children) and weakest on form. A reader whose tradition teaches a particular form can keep it. Nothing in the guidelines asks otherwise.
+The three views disagree on whether form carries moral weight. The first and third say it does. The second says conduct is what counts. The disagreement is real, and the traditions have held it for centuries. The book does not claim to settle it.
